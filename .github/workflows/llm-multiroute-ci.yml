@@ -76,7 +76,7 @@ jobs:
         id: meta
         uses: docker/metadata-action@v5
         with:
-          images: jiayingST/llm-multiroute
+          images: jiayingst/llm-multiroute
           tags: |
             type=sha
             type=ref,event=branch
@@ -89,7 +89,7 @@ jobs:
         with:
           context: llm-multiroute
           load: true
-          tags: jiayingST/llm-multiroute:scan
+          tags: jiayingst/llm-multiroute:scan
           cache-from: type=gha
           cache-to: type=gha,mode=max
 
@@ -98,7 +98,7 @@ jobs:
         env:
           TRIVY_DISABLE_VEX_NOTICE: "true"
         with:
-          image-ref: jiayingST/llm-multiroute:scan
+          image-ref: jiayingst/llm-multiroute:scan
           format: 'table'
           exit-code: '1'
           severity: 'CRITICAL,HIGH'
@@ -108,7 +108,7 @@ jobs:
         if: github.event_name != 'pull_request'
         uses: docker/login-action@v3
         with:
-          username: jiayingST
+          username: jiayingst
           password: ${{ secrets.DOCKERHUB_TOKEN }}
 
       - name: Push Docker image

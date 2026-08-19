@@ -27,7 +27,7 @@
 
 
   #  Added to both workflows - llm-multiroute-llm-frontend-python                                                    
-  - Docker Hub Login — Authenticates using jiayingST and the          
+  - Docker Hub Login — Authenticates using jiayingst and the          
   DOCKERHUB_TOKEN secret. Skipped on pull requests to avoid exposing credentials.
   - Metadata extraction — Uses docker/metadata-action@v5 to generate smart tags:
     - sha-<commit> on every build
@@ -41,12 +41,12 @@
   ┌─────────────────────┬────────────────────────────────┐             
   │      Workflow       │             Image              │             
   ├─────────────────────┼────────────────────────────────┤             
-  │ llm-multiroute      │ jiayingST/llm-multiroute      │             
+  │ llm-multiroute      │ jiayingst/llm-multiroute      │             
   ├─────────────────────┼────────────────────────────────┤             
-  │ llm-frontend-python │ jiayingST/llm-frontend-python │             
+  │ llm-frontend-python │ jiayingst/llm-frontend-python │             
   └─────────────────────┴────────────────────────────────┘             
   Required secret
   Add this in your repo settings (Settings > Secrets and variables > Actions):
   Secret: DOCKERHUB_TOKEN
-  Purpose: Docker Hub access token for jiayingST (generate at https://hub.docker.com/settings/security)
+  Purpose: Docker Hub access token for jiayingst (generate at https://hub.docker.com/settings/security)
   Use a Docker Hub access token rather than your password — you can create one under Account Settings > Security > Access Tokens.
